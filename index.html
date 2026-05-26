@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Automation All - Otomatisasi & Komponen IoT</title>
+  <meta name="description"
+    content="Toko terpercaya untuk komponen elektronik, sensor, Arduino, ESP32, dan jasa 3D print. 100% bergaransi dan kualitas terjamin." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22%2300d4aa%22><path d=%22M13 2L3 14h9l-1 8 10-12h-9l1-8z%22/></svg>">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+        </svg>
+      </div>
+      <div class="nav-logo-text">Automation<span>All</span></div>
+    </a>
+    <div class="nav-actions">
+      <a href="https://wa.me/6281317409994?text=Halo%20Tim%20Automation%20All%2C%20saya%20ingin%20konsultasi%20mengenai%20proyek%2Fkomponen."
+        target="_blank" class="btn-nav-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-8.413-18.297A11.815 11.815 0 00.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+        Tanya Admin
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-bg-gradient"></div>
+      <canvas id="circuit-canvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-up delay-1">
+        <span class="hero-badge-dot"></span> <span class="mono-badge">Ready Stock Jakarta</span>
+      </div>
+      <h1 class="hero-headline animate-fade-up delay-2">
+        <span id="static-head">Pusat Komponen & Solusi</span><br />
+        <span class="gradient-text typo-terminal" id="typing-text"></span><span class="cursor">_</span>
+      </h1>
+      <p class="hero-sub animate-fade-up delay-3">
+        Menyediakan beragam komponen elektronik, sensor, modul IoT, dan layanan 3D printing profesional untuk mendukung
+        realisasi proyek Anda.
+      </p>
+      <div class="hero-cta animate-fade-up delay-4">
+        <a href="https://shopee.co.id/" target="_blank" class="btn-shopee-outline">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M16 5h-1V4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v1H8a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3zM11 4h2v1h-2V4zm6 17H7V8h1.22c.98 1.95 2.66 3 4.78 3 2.12 0 3.8-1.05 4.78-3H17v13z" />
+          </svg>
+          Belanja Sekarang
+        </a>
+        <a href="https://wa.me/6281317409994?text=Halo%20Tim%20Automation%20All%2C%20apakah%20bisa%20cek%20ketersediaan%20stock%3F"
+          target="_blank" class="btn-wa-outline">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-8.413-18.297A11.815 11.815 0 00.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+          Kontak Admin
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Bar -->
+  <section id="trust-bar" class="reveal">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <div class="trust-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+          </svg>
+        </div>
+        <h3 class="trust-label">Admin Paham<br>Teknis</h3>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+            </path>
+          </svg>
+        </div>
+        <h3 class="trust-label">100% Bergaransi<br>Tukar Baru</h3>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"></path>
+          </svg>
+        </div>
+        <h3 class="trust-label">Dikirim Hari<br>yang Sama</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Store Profile -->
+  <section id="store-profile" class="reveal">
+    <div class="store-inner">
+      <div class="store-header">
+        <div class="store-avatar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+          </svg>
+        </div>
+        <div class="store-title-wrap">
+          <h2 class="store-title">Automation All</h2>
+          <div class="store-status">
+            <span class="status-dot"></span> Aktif 46 menit lalu
+          </div>
+          <div class="store-badge">Star+</div>
+        </div>
+      </div>
+      <div class="store-stats">
+        <div class="stat-item">
+          <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M2 7h20v14H2z" />
+              <path d="M16 10a4 4 0 01-8 0" />
+            </svg></span>
+          <div class="stat-info">
+            <span class="stat-label">Produk</span>
+            <span class="stat-value">273</span>
+          </div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 20.09l-5.636-5.637a5 5 0 117.071-7.072 5 5 0 017.072 7.072L12 20.09z" />
+            </svg></span>
+          <div class="stat-info">
+            <span class="stat-label">Penilaian</span>
+            <span class="stat-value">4.8 <small>(8,5RB)</small></span>
+          </div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" />
+              <polyline points="17 8 12 3 7 8" />
+              <line x1="12" y1="3" x2="12" y2="15" />
+            </svg></span>
+          <div class="stat-info">
+            <span class="stat-label">Performa Chat</span>
+            <span class="stat-value">97%</span>
+          </div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M23 21v-2a4 4 0 00-3-3.87" />
+              <path d="M16 3.13a4 4 0 010 7.75" />
+            </svg></span>
+          <div class="stat-info">
+            <span class="stat-label">Pengikut</span>
+            <span class="stat-value">979</span>
+          </div>
+        </div>
+        <div class="stat-item">
+          <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg></span>
+          <div class="stat-info">
+            <span class="stat-label">Bergabung</span>
+            <span class="stat-value">10 Tahun Lalu</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalog Section (Sidebar + Grid) -->
+  <section id="catalog" class="reveal">
+    <div class="section-header">
+      <h2 class="section-title">Katalog <span>Produk</span></h2>
+    </div>
+    <div class="catalog-container">
+      <!-- Sidebar Categories (Horizontal on mobile, vertical on desktop) -->
+      <aside class="catalog-sidebar">
+        <div class="sidebar-title hidden-mobile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="8" y1="6" x2="21" y2="6" />
+            <line x1="8" y1="12" x2="21" y2="12" />
+            <line x1="8" y1="18" x2="21" y2="18" />
+            <line x1="3" y1="6" x2="3.01" y2="6" />
+            <line x1="3" y1="12" x2="3.01" y2="12" />
+            <line x1="3" y1="18" x2="3.01" y2="18" />
+          </svg>
+          Kategori
+        </div>
+        <div class="categories-track" id="categoryGrid">
+          <!-- Injected via JS -->
+        </div>
+      </aside>
+
+      <!-- Main Products Grid -->
+      <main class="catalog-main">
+        <div class="products-grid" id="productGrid">
+          <!-- Injected via JS -->
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-logo">Automation<span>All</span></div>
+    <p class="footer-sub">Partner Elektronik & IoT Anda</p>
+
+    <div class="footer-info">
+      <div class="footer-info-item">
+        <svg viewBox="0 0 24 24" fill="none" class="info-icon" stroke="currentColor" stroke-width="2">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <p>Ruko Astha Arcade, blok A29, Sindang Panon, Kec. Sindang Jaya, Kabupaten Tangerang, Banten 15560</p>
+      </div>
+      <div class="footer-info-item">
+        <svg viewBox="0 0 24 24" fill="none" class="info-icon" stroke="currentColor" stroke-width="2">
+          <path
+            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+          </path>
+        </svg>
+        <p>0813-1740-9994</p>
+      </div>
+    </div>
+
+    <div class="footer-links">
+      <a href="https://shopee.co.id/" target="_blank">Shopee</a>
+      <a href="https://wa.me/6281317409994?text=Halo%20Tim%20Automation%20All" target="_blank">WhatsApp</a>
+      <a href="#" target="_blank">Instagram</a>
+    </div>
+    <p class="footer-copy">© 2026 Automation All. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
